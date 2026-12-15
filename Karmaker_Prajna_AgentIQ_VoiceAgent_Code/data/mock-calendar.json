@@ -1,0 +1,54 @@
+{
+  "slots": [
+    {
+      "day": "Monday",
+      "time": "9:00am",
+      "service": "Cleaning",
+      "status": "requested",
+      "requested_at": "2026-12-15T03:26:52.457Z",
+      "session_id": "01af8c43-203f-4b62-87dc-84f24e39c6b8"
+    },
+    {
+      "day": "Monday",
+      "time": "11:30am",
+      "service": "New patient exam",
+      "status": "requested",
+      "requested_at": "2026-12-15T03:29:29.639Z",
+      "session_id": "a4943604-1fe1-4bc9-9d02-c9249251fda2"
+    },
+    {
+      "day": "Monday",
+      "time": "4:00pm",
+      "service": "Whitening consult",
+      "status": "requested",
+      "requested_at": "2026-12-15T03:33:06.114Z",
+      "session_id": "a86d7164-c6af-4a25-98be-4245495c4f3d"
+    },
+    {
+      "day": "Tuesday",
+      "time": "10:00am",
+      "service": "Cleaning",
+      "status": "available"
+    },
+    {
+      "day": "Tuesday",
+      "time": "1:00pm",
+      "service": "New patient exam",
+      "status": "available"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:30am",
+      "service": "Whitening consult",
+      "status": "requested",
+      "requested_at": "2026-12-15T03:33:37.828Z",
+      "session_id": "a86d7164-c6af-4a25-98be-4245495c4f3d"
+    },
+    {
+      "day": "Wednesday",
+      "time": "3:00pm",
+      "service": "Cleaning",
+      "status": "available"
+    }
+  ]
+}

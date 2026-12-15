@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f2ed" />
+    <title>Voice Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Voice Room home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>voice room</span>
+        </a>
+        <div class="topbar-right"><span class="secure-dot"></span><span>Private session</span><a class="staff-link" href="/staff">Staff records</a></div>
+      </header>
+
+      <section class="layout">
+        <div class="intro">
+          <div class="eyebrow"><span class="eyebrow-line"></span> BRIGHTSMILE DENTAL · AFTER HOURS</div>
+          <h1>A phone call,<br /><span>at your pace.</span></h1>
+          <p class="intro-copy">Call the office, hear the greeting, then speak naturally. The assistant listens for pauses and replies aloud.</p>
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18" /></svg></div>
+            <div><strong>Just you and the conversation</strong><small>Mic stays local while connected; speech is sent one turn at a time.</small></div>
+          </div>
+        </div>
+
+        <section class="conversation-card" aria-label="Voice conversation">
+          <div class="card-head">
+          <div><div class="card-kicker">SIMULATED PHONE CALL</div><h2>BrightSmile Dental</h2></div>
+            <button class="reset-button" id="resetButton" type="button" title="Clear this call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4" /></svg><span>New call</span></button>
+          </div>
+
+          <div class="dialogue" id="dialogue" aria-live="polite">
+            <div class="welcome" id="welcome">
+              <div class="orb" aria-hidden="true"><span class="orb-core"></span><span class="orb-ring ring-one"></span><span class="orb-ring ring-two"></span><span class="orb-spark spark-one"></span><span class="orb-spark spark-two"></span></div>
+              <h3>Ready to call?</h3>
+              <p>Start the call to hear the after-hours greeting.</p>
+            </div>
+            <div class="messages" id="messages"></div>
+          </div>
+
+          <div class="controls">
+            <div class="status-line"><span class="status-indicator" id="statusIndicator"></span><span id="statusText">Ready to call</span><span class="record-timer" id="recordTimer"></span></div>
+            <div class="call-controls">
+              <button class="talk-button" id="talkButton" type="button" disabled>
+                <span class="button-mic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2c1 2 3 4 5 5l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2Z"/></svg></span>
+                <span id="buttonLabel">Call BrightSmile</span>
+              </button>
+              <button class="interrupt-button" id="interruptButton" type="button" hidden>Interrupt assistant</button>
+            </div>
+            <p class="keyboard-hint">Speak naturally while connected <span>·</span> Tap End call when finished</p>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer"><span>Speech is transcribed to create a reply. Voice playback uses your browser’s speech service.</span><span class="footer-dot">●</span><span>AI can make mistakes</span></footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
